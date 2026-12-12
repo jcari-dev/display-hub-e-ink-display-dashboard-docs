@@ -131,6 +131,9 @@ Users can select their preferred news outlet/provider from the available RSS fee
 
 #### Spanish  
 ##### El País  
+
+> The settings page lists El País, but the server has no El País feeds, so choosing it shows no headlines.
+
 - **Categories:**  
   - España  
   - América  

@@ -49,7 +49,7 @@ const modules = [
 	{
 		title: "News headlines",
 		provider: "RSS providers",
-		description: "English and Spanish headlines from configurable publications and feeds.",
+		description: "English headlines from The New York Times and Reuters feeds you choose.",
 		image: "img/news_module_sample.jpg",
 		imageAlt: "News headline rendered on the Display Hub e-ink screen",
 		href: "/docs/modules/news",

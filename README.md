@@ -1,6 +1,14 @@
-# Display Hub Documentation  
+# Display Hub documentation
 
-This repository contains the documentation for **Display Hub**.  
-The main project repository can be found [here](https://github.com/jcari-dev/display-hub-e-ink-display-dashboard).  
+The documentation site for [Display Hub](https://github.com/jcari-dev/display-hub-e-ink-display-dashboard), an e-ink dashboard for Raspberry Pi.
 
-These docs were written with ❤️ and by me, with the help of [Docusaurus](https://docusaurus.io/).  
+**Read it at [jcari-dev.github.io/display-hub-e-ink-display-dashboard-docs](https://jcari-dev.github.io/display-hub-e-ink-display-dashboard-docs/).**
+
+Built with [Docusaurus](https://docusaurus.io/). To preview it locally:
+
+```sh
+npm install
+npm start
+```
+
+`npm run deploy` builds the site and publishes it to the `gh-pages` branch.

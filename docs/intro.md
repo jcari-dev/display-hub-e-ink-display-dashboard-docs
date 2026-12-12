@@ -6,33 +6,21 @@ sidebar_position: 1
 
 ![All Modules Sample](/img/all_modules_sample.jpg)
 
-**Display Hub** is an innovative e-ink display manager designed to simplify how we interact with e-ink screens. With a strong focus on **modularity** and **usability**, Display Hub empowers users to configure and display essential information effortlessly through an intuitive drag-and-drop web interface. It bridges the gap between the potential of **technology** and **everyday accessibility**, showcasing how complex systems can be made elegant and easy to use.
+**Display Hub** puts the things you check every day on a small e-ink screen driven by a Raspberry Pi. You choose and arrange modules in a drag-and-drop web page, and the Pi draws them on the display.
 
-## Key Features
+## Modules
 
-- **Modular Design**:  
-  Customize your e-ink display with these powerful modules:
-  - **Traffic Incidents**: Stay informed with live traffic updates using the [**TomTom Traffic API**](https://developer.tomtom.com/traffic-api/documentation).
-  - **News Headlines**: Get updates from outlets like [**The New York Times**](https://www.nytimes.com/) and [**El País**](https://elpais.com/), supporting news in both **English** and **Spanish**.
-  - **Stock Prices**: Track the latest stock prices and changes using [**yfinance**](https://pypi.org/project/yfinance/) (powered by Yahoo! Finance).
-  - **Weather Forecast**: Receive real-time weather updates via the [**Open-Meteo API**](https://open-meteo.com/).
-  - **Email Alerts** *(in progress)*: Soon to support notifications from [**Gmail**](https://mail.google.com/) and [**Outlook**](https://outlook.live.com/).
+- **Traffic**: incidents from the [TomTom Traffic API](https://developer.tomtom.com/traffic-api/documentation).
+- **News**: English headlines from The New York Times and Reuters RSS feeds.
+- **Stocks**: latest price and daily change through [yfinance](https://pypi.org/project/yfinance/), which reads Yahoo Finance.
+- **Weather**: current conditions from the [Open-Meteo API](https://open-meteo.com/).
+- **Email**: unfinished. It shows sample text and never connects to a mailbox.
 
+## Highlights
 
-- **Web-Based GUI**:  
-  The **drag-and-drop web interface** makes configuring and managing modules effortless, even for those without technical expertise.
-
-- **Real-Time Updates**:  
-  Modules pull **live data** from external APIs, ensuring the information displayed is always fresh and accurate.
-
-- **One-Click Installation**:  
-  With a simple **one-command setup**, even first-time users can get started in minutes.
-
-- **Cross-Language Support**:  
-  The News module currently supports **English** and **Spanish**, with plans to expand to other languages in the future.
-
-- **Runs on Raspberry Pi**:  
-  Designed to work seamlessly on **Raspberry Pi devices**, Display Hub is lightweight and energy-efficient, making it perfect for home projects.
+- **Set up from a web page.** Drag modules into place and save; no config files to edit.
+- **One-command start.** With Docker and Docker Compose installed, `setup.sh` builds and starts everything.
+- **Runs on a Raspberry Pi** with a Waveshare e-paper display. Supported models are listed in the docs.
 
 ## Purpose
 
